@@ -1,0 +1,9 @@
+. normal {
+Teks ditampilkan dengan font-style: normal; gaya normal */
+}
+.italic { 
+    font-style: italic; Teks ditampilkan dengan gaya italic  */
+}
+.oblique {
+font-style: oblique; Teks ditampilkan dengan gaya oblique */
+}

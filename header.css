@@ -1,0 +1,20 @@
+/* Style the body */
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Header/Logo Title */
+.header {
+    padding: 30px;
+    text-align: center;
+    background-image: url(../putraaa.jpg);
+    color: white;
+    font-size: 80px;
+}
+
+/* Page Content */
+.content {
+    padding: 20px;
+    width: 50%;
+}

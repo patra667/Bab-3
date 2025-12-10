@@ -1,0 +1,93 @@
+/* styles.css */
+
+/* Reset sederhana */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Grid container utama */
+.container {
+  display: grid;
+  grid-template-areas:
+    "navbar navbar navbar"
+    "header header header"
+    "sidebar content content"
+    "footer footer footer";
+  grid-template-columns: 200px 1fr 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100vh;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Navbar */
+.navbar {
+  grid-area: navbar;
+  background-color: #333;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+/* Header */
+.header {
+  grid-area: header;
+  background-color: #4CAF50;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+/* Sidebar */
+.sidebar {
+  grid-area: sidebar;
+  background-color: #f4f4f4;
+  padding: 10px;
+  min-height: 150px; /* opsional */
+  border-radius: 6px;
+}
+
+/* Content utama */
+.content {
+  grid-area: content;
+  background-color: #ffffff;
+  padding: 10px;
+  min-height: 150px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* Footer */
+.footer {
+  grid-area: footer;
+  background-color: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+/* Responsif sederhana: saat layar sempit, jadikan 1 kolom */
+@media (max-width: 760px) {
+  .container {
+    grid-template-areas:
+      "navbar"
+      "header"
+      "content"
+      "sidebar"
+      "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .sidebar {
+    order: 999; /* opsional: letakkan bawah konten */
+  }
+}

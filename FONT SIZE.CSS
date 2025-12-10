@@ -1,0 +1,40 @@
+/* Atur ukuran dasar untuk <html> atau body jika perlu */
+html {
+  /* 1rem = 16px secara default di banyak browser.
+     Jika ingin mengubah skala seluruh situs, ubah nilai ini. */
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* Styling dasar */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem; /* 1rem = 16px */
+  line-height: 1.6;
+  margin: 1.5rem;
+  color: #222;
+}
+
+/* ukuran judul sesuai permintaan */
+h1 {
+  font-size: 2rem; /* 32px */
+  margin-bottom: 0.75rem;
+}
+
+/* Kelas untuk memperbesar teks */
+.large-text {
+  font-size: 1.5rem; /* 32px */
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Kelas untuk memperkecil teks */
+.small-text {
+  font-size: 0.75rem; /* 12px */
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
